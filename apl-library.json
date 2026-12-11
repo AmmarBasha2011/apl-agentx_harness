@@ -1,0 +1,20 @@
+{
+  "name": "agentx_harness",
+  "package": "agentx-harness",
+  "version": "1.0.0",
+  "title": "مكتبة agentx_harness للغة APL",
+  "description": "مكتبة aiperf للغة APL. كلمات عربية للغة APL تلف حزمة aiperf.",
+  "entry": "agentx_harness_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentx-harness"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentx_harness"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentx_harness"
+}
